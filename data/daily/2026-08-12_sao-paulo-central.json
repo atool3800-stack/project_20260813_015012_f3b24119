@@ -1,0 +1,218 @@
+[
+  {
+    "site": "sao-paulo-central",
+    "department": "Emergency",
+    "shift": "morning",
+    "outpatient_volume": 26,
+    "inpatient_volume": 19,
+    "avg_waiting_time_minutes": 50.4,
+    "patient_satisfaction_score": 96.3
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Emergency",
+    "shift": "afternoon",
+    "outpatient_volume": 13,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 59.6,
+    "patient_satisfaction_score": 65.4
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Emergency",
+    "shift": "night",
+    "outpatient_volume": 69,
+    "inpatient_volume": 5,
+    "avg_waiting_time_minutes": 9.3,
+    "patient_satisfaction_score": 75.2
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Cardiology",
+    "shift": "morning",
+    "outpatient_volume": 37,
+    "inpatient_volume": 14,
+    "avg_waiting_time_minutes": 32.8,
+    "patient_satisfaction_score": 90.4
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Cardiology",
+    "shift": "afternoon",
+    "outpatient_volume": 58,
+    "inpatient_volume": 8,
+    "avg_waiting_time_minutes": 68.9,
+    "patient_satisfaction_score": 93.3
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Cardiology",
+    "shift": "night",
+    "outpatient_volume": 42,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 45.0,
+    "patient_satisfaction_score": 90.0
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Pediatrics",
+    "shift": "morning",
+    "outpatient_volume": 16,
+    "inpatient_volume": 11,
+    "avg_waiting_time_minutes": 24.1,
+    "patient_satisfaction_score": 62.7
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Pediatrics",
+    "shift": "afternoon",
+    "outpatient_volume": 15,
+    "inpatient_volume": 24,
+    "avg_waiting_time_minutes": 7.6,
+    "patient_satisfaction_score": 69.9
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Pediatrics",
+    "shift": "night",
+    "outpatient_volume": 12,
+    "inpatient_volume": 19,
+    "avg_waiting_time_minutes": 18.0,
+    "patient_satisfaction_score": 65.0
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Orthopedics",
+    "shift": "morning",
+    "outpatient_volume": 24,
+    "inpatient_volume": 18,
+    "avg_waiting_time_minutes": 85.6,
+    "patient_satisfaction_score": 78.6
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Orthopedics",
+    "shift": "afternoon",
+    "outpatient_volume": 42,
+    "inpatient_volume": 24,
+    "avg_waiting_time_minutes": 36.4,
+    "patient_satisfaction_score": 84.2
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Orthopedics",
+    "shift": "night",
+    "outpatient_volume": 24,
+    "inpatient_volume": 24,
+    "avg_waiting_time_minutes": 74.6,
+    "patient_satisfaction_score": 98.6
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "General Medicine",
+    "shift": "morning",
+    "outpatient_volume": 23,
+    "inpatient_volume": 18,
+    "avg_waiting_time_minutes": 7.2,
+    "patient_satisfaction_score": 72.5
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "General Medicine",
+    "shift": "afternoon",
+    "outpatient_volume": 58,
+    "inpatient_volume": 12,
+    "avg_waiting_time_minutes": 85.0,
+    "patient_satisfaction_score": 67.9
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "General Medicine",
+    "shift": "night",
+    "outpatient_volume": 41,
+    "inpatient_volume": 3,
+    "avg_waiting_time_minutes": 64.3,
+    "patient_satisfaction_score": 72.1
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Maternity",
+    "shift": "morning",
+    "outpatient_volume": 25,
+    "inpatient_volume": 25,
+    "avg_waiting_time_minutes": 88.6,
+    "patient_satisfaction_score": 91.3
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Maternity",
+    "shift": "afternoon",
+    "outpatient_volume": 54,
+    "inpatient_volume": 17,
+    "avg_waiting_time_minutes": 41.4,
+    "patient_satisfaction_score": 74.8
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Maternity",
+    "shift": "night",
+    "outpatient_volume": 74,
+    "inpatient_volume": 20,
+    "avg_waiting_time_minutes": 34.0,
+    "patient_satisfaction_score": 94.0
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Oncology",
+    "shift": "morning",
+    "outpatient_volume": 72,
+    "inpatient_volume": 3,
+    "avg_waiting_time_minutes": 41.8,
+    "patient_satisfaction_score": 74.5
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Oncology",
+    "shift": "afternoon",
+    "outpatient_volume": 68,
+    "inpatient_volume": 22,
+    "avg_waiting_time_minutes": 18.0,
+    "patient_satisfaction_score": 67.0
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Oncology",
+    "shift": "night",
+    "outpatient_volume": 76,
+    "inpatient_volume": 20,
+    "avg_waiting_time_minutes": 28.0,
+    "patient_satisfaction_score": 92.3
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Neurology",
+    "shift": "morning",
+    "outpatient_volume": 78,
+    "inpatient_volume": 24,
+    "avg_waiting_time_minutes": 46.1,
+    "patient_satisfaction_score": 77.4
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Neurology",
+    "shift": "afternoon",
+    "outpatient_volume": 44,
+    "inpatient_volume": 10,
+    "avg_waiting_time_minutes": 77.4,
+    "patient_satisfaction_score": 93.2
+  },
+  {
+    "site": "sao-paulo-central",
+    "department": "Neurology",
+    "shift": "night",
+    "outpatient_volume": 21,
+    "inpatient_volume": 8,
+    "avg_waiting_time_minutes": 79.9,
+    "patient_satisfaction_score": 69.8
+  }
+]

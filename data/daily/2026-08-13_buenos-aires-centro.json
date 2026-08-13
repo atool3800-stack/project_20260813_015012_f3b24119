@@ -1,0 +1,218 @@
+[
+  {
+    "site": "buenos-aires-centro",
+    "department": "Emergency",
+    "shift": "morning",
+    "outpatient_volume": 15,
+    "inpatient_volume": 7,
+    "avg_waiting_time_minutes": 65.1,
+    "patient_satisfaction_score": 99.6
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Emergency",
+    "shift": "afternoon",
+    "outpatient_volume": 77,
+    "inpatient_volume": 16,
+    "avg_waiting_time_minutes": 56.8,
+    "patient_satisfaction_score": 74.6
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Emergency",
+    "shift": "night",
+    "outpatient_volume": 46,
+    "inpatient_volume": 12,
+    "avg_waiting_time_minutes": 39.7,
+    "patient_satisfaction_score": -11.6
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Cardiology",
+    "shift": "morning",
+    "outpatient_volume": 16,
+    "inpatient_volume": 25,
+    "avg_waiting_time_minutes": 58.6,
+    "patient_satisfaction_score": 73.4
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Cardiology",
+    "shift": "afternoon",
+    "outpatient_volume": 52,
+    "inpatient_volume": 3,
+    "avg_waiting_time_minutes": 52.4,
+    "patient_satisfaction_score": 75.5
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Cardiology",
+    "shift": "night",
+    "outpatient_volume": 42,
+    "inpatient_volume": 23,
+    "avg_waiting_time_minutes": 77.4,
+    "patient_satisfaction_score": 98.6
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Pediatrics",
+    "shift": "morning",
+    "outpatient_volume": 29,
+    "inpatient_volume": 10,
+    "avg_waiting_time_minutes": 11.9,
+    "patient_satisfaction_score": 86.5
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Pediatrics",
+    "shift": "afternoon",
+    "outpatient_volume": 54,
+    "inpatient_volume": 9,
+    "avg_waiting_time_minutes": 87.3,
+    "patient_satisfaction_score": 87.9
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Pediatrics",
+    "shift": "night",
+    "outpatient_volume": 60,
+    "inpatient_volume": 4,
+    "avg_waiting_time_minutes": 55.6,
+    "patient_satisfaction_score": 97.5
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Orthopedics",
+    "shift": "morning",
+    "outpatient_volume": 49,
+    "inpatient_volume": 17,
+    "avg_waiting_time_minutes": 37.0,
+    "patient_satisfaction_score": 91.7
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Orthopedics",
+    "shift": "afternoon",
+    "outpatient_volume": 26,
+    "inpatient_volume": 21,
+    "avg_waiting_time_minutes": 64.7,
+    "patient_satisfaction_score": 97.9
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Orthopedics",
+    "shift": "night",
+    "outpatient_volume": 77,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 59.9,
+    "patient_satisfaction_score": 76.9
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "General Medicine",
+    "shift": "morning",
+    "outpatient_volume": 56,
+    "inpatient_volume": 0,
+    "avg_waiting_time_minutes": 35.8,
+    "patient_satisfaction_score": 67.2
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "General Medicine",
+    "shift": "afternoon",
+    "outpatient_volume": 37,
+    "inpatient_volume": 10,
+    "avg_waiting_time_minutes": 85.6,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "General Medicine",
+    "shift": "night",
+    "outpatient_volume": 38,
+    "inpatient_volume": 4,
+    "avg_waiting_time_minutes": 18.2,
+    "patient_satisfaction_score": 71.8
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Maternity",
+    "shift": "morning",
+    "outpatient_volume": 22,
+    "inpatient_volume": 16,
+    "avg_waiting_time_minutes": 70.5,
+    "patient_satisfaction_score": 93.4
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Maternity",
+    "shift": "afternoon",
+    "outpatient_volume": 77,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 61.3,
+    "patient_satisfaction_score": 95.1
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Maternity",
+    "shift": "night",
+    "outpatient_volume": 26,
+    "inpatient_volume": 19,
+    "avg_waiting_time_minutes": 37.0,
+    "patient_satisfaction_score": 66.5
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Oncology",
+    "shift": "morning",
+    "outpatient_volume": 31,
+    "inpatient_volume": 23,
+    "avg_waiting_time_minutes": 42.2,
+    "patient_satisfaction_score": 76.4
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Oncology",
+    "shift": "afternoon",
+    "outpatient_volume": 40,
+    "inpatient_volume": 14,
+    "avg_waiting_time_minutes": 56.9,
+    "patient_satisfaction_score": 90.1
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Oncology",
+    "shift": "night",
+    "outpatient_volume": 67,
+    "inpatient_volume": 7,
+    "avg_waiting_time_minutes": 50.4,
+    "patient_satisfaction_score": 72.4
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Neurology",
+    "shift": "morning",
+    "outpatient_volume": 70,
+    "inpatient_volume": 6,
+    "avg_waiting_time_minutes": 36.3,
+    "patient_satisfaction_score": 97.9
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Neurology",
+    "shift": "afternoon",
+    "outpatient_volume": 66,
+    "inpatient_volume": 14,
+    "avg_waiting_time_minutes": 70.4,
+    "patient_satisfaction_score": 91.1
+  },
+  {
+    "site": "buenos-aires-centro",
+    "department": "Neurology",
+    "shift": "night",
+    "outpatient_volume": 74,
+    "inpatient_volume": 16,
+    "avg_waiting_time_minutes": 40.6,
+    "patient_satisfaction_score": 66.5
+  }
+]

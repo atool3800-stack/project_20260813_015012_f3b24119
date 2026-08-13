@@ -1,0 +1,218 @@
+[
+  {
+    "site": "buenos-aires-norte",
+    "department": "Emergency",
+    "shift": "morning",
+    "outpatient_volume": 35,
+    "inpatient_volume": 25,
+    "avg_waiting_time_minutes": 56.4,
+    "patient_satisfaction_score": 94.9
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Emergency",
+    "shift": "afternoon",
+    "outpatient_volume": 16,
+    "inpatient_volume": 20,
+    "avg_waiting_time_minutes": 45.9,
+    "patient_satisfaction_score": 125.0
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Emergency",
+    "shift": "night",
+    "outpatient_volume": 23,
+    "inpatient_volume": 22,
+    "avg_waiting_time_minutes": 76.9,
+    "patient_satisfaction_score": 94.0
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Cardiology",
+    "shift": "morning",
+    "outpatient_volume": 46,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 69.9,
+    "patient_satisfaction_score": 70.9
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Cardiology",
+    "shift": "afternoon",
+    "outpatient_volume": 75,
+    "inpatient_volume": 4,
+    "avg_waiting_time_minutes": 75.6,
+    "patient_satisfaction_score": 63.7
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Cardiology",
+    "shift": "night",
+    "outpatient_volume": 38,
+    "inpatient_volume": 14,
+    "avg_waiting_time_minutes": 80.2,
+    "patient_satisfaction_score": 97.2
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Pediatrics",
+    "shift": "morning",
+    "outpatient_volume": 63,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 38.7,
+    "patient_satisfaction_score": 75.0
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Pediatrics",
+    "shift": "afternoon",
+    "outpatient_volume": 59,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 36.9,
+    "patient_satisfaction_score": 61.1
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Pediatrics",
+    "shift": "night",
+    "outpatient_volume": 22,
+    "inpatient_volume": 22,
+    "avg_waiting_time_minutes": 60.2,
+    "patient_satisfaction_score": 91.7
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Orthopedics",
+    "shift": "morning",
+    "outpatient_volume": 27,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 29.4,
+    "patient_satisfaction_score": 93.2
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Orthopedics",
+    "shift": "afternoon",
+    "outpatient_volume": 27,
+    "inpatient_volume": 24,
+    "avg_waiting_time_minutes": 65.0,
+    "patient_satisfaction_score": 77.9
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Orthopedics",
+    "shift": "night",
+    "outpatient_volume": 10,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 6.6,
+    "patient_satisfaction_score": 68.6
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "General Medicine",
+    "shift": "morning",
+    "outpatient_volume": 29,
+    "inpatient_volume": 17,
+    "avg_waiting_time_minutes": 84.9,
+    "patient_satisfaction_score": 84.4
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "General Medicine",
+    "shift": "afternoon",
+    "outpatient_volume": 64,
+    "inpatient_volume": 3,
+    "avg_waiting_time_minutes": 71.0,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "General Medicine",
+    "shift": "night",
+    "outpatient_volume": 25,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 25.3,
+    "patient_satisfaction_score": 85.6
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Maternity",
+    "shift": "morning",
+    "outpatient_volume": 68,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 14.4,
+    "patient_satisfaction_score": 96.2
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Maternity",
+    "shift": "afternoon",
+    "outpatient_volume": 78,
+    "inpatient_volume": 0,
+    "avg_waiting_time_minutes": 58.7,
+    "patient_satisfaction_score": 83.0
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Maternity",
+    "shift": "night",
+    "outpatient_volume": 28,
+    "inpatient_volume": 9,
+    "avg_waiting_time_minutes": 41.5,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Oncology",
+    "shift": "morning",
+    "outpatient_volume": 40,
+    "inpatient_volume": 18,
+    "avg_waiting_time_minutes": 40.4,
+    "patient_satisfaction_score": 86.6
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Oncology",
+    "shift": "afternoon",
+    "outpatient_volume": 20,
+    "inpatient_volume": 16,
+    "avg_waiting_time_minutes": 87.8,
+    "patient_satisfaction_score": 62.7
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Oncology",
+    "shift": "night",
+    "outpatient_volume": 77,
+    "inpatient_volume": 17,
+    "avg_waiting_time_minutes": 48.1,
+    "patient_satisfaction_score": 99.5
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Neurology",
+    "shift": "morning",
+    "outpatient_volume": 80,
+    "inpatient_volume": 0,
+    "avg_waiting_time_minutes": 38.2,
+    "patient_satisfaction_score": 78.8
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Neurology",
+    "shift": "afternoon",
+    "outpatient_volume": 59,
+    "inpatient_volume": 11,
+    "avg_waiting_time_minutes": 26.6,
+    "patient_satisfaction_score": 60.6
+  },
+  {
+    "site": "buenos-aires-norte",
+    "department": "Neurology",
+    "shift": "night",
+    "outpatient_volume": 18,
+    "inpatient_volume": 11,
+    "avg_waiting_time_minutes": 25.5,
+    "patient_satisfaction_score": 86.3
+  }
+]

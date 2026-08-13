@@ -1,0 +1,218 @@
+[
+  {
+    "site": "cordoba",
+    "department": "Emergency",
+    "shift": "morning",
+    "outpatient_volume": 23,
+    "inpatient_volume": 24,
+    "avg_waiting_time_minutes": 54.5,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "Emergency",
+    "shift": "afternoon",
+    "outpatient_volume": 27,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 34.9,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "Emergency",
+    "shift": "night",
+    "outpatient_volume": 32,
+    "inpatient_volume": 24,
+    "avg_waiting_time_minutes": 63.2,
+    "patient_satisfaction_score": 148.4
+  },
+  {
+    "site": "cordoba",
+    "department": "Cardiology",
+    "shift": "morning",
+    "outpatient_volume": 71,
+    "inpatient_volume": 20,
+    "avg_waiting_time_minutes": 20.5,
+    "patient_satisfaction_score": 131.9
+  },
+  {
+    "site": "cordoba",
+    "department": "Cardiology",
+    "shift": "afternoon",
+    "outpatient_volume": 68,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 29.9,
+    "patient_satisfaction_score": 121.4
+  },
+  {
+    "site": "cordoba",
+    "department": "Cardiology",
+    "shift": "night",
+    "outpatient_volume": 35,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 31.8,
+    "patient_satisfaction_score": 128.7
+  },
+  {
+    "site": "cordoba",
+    "department": "Pediatrics",
+    "shift": "morning",
+    "outpatient_volume": 60,
+    "inpatient_volume": 17,
+    "avg_waiting_time_minutes": 45.2,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "Pediatrics",
+    "shift": "afternoon",
+    "outpatient_volume": 34,
+    "inpatient_volume": 9,
+    "avg_waiting_time_minutes": 35.3,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "Pediatrics",
+    "shift": "night",
+    "outpatient_volume": 52,
+    "inpatient_volume": 8,
+    "avg_waiting_time_minutes": 15.6,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "Orthopedics",
+    "shift": "morning",
+    "outpatient_volume": 61,
+    "inpatient_volume": 23,
+    "avg_waiting_time_minutes": 42.4,
+    "patient_satisfaction_score": 125.4
+  },
+  {
+    "site": "cordoba",
+    "department": "Orthopedics",
+    "shift": "afternoon",
+    "outpatient_volume": 53,
+    "inpatient_volume": 5,
+    "avg_waiting_time_minutes": 47.2,
+    "patient_satisfaction_score": 139.2
+  },
+  {
+    "site": "cordoba",
+    "department": "Orthopedics",
+    "shift": "night",
+    "outpatient_volume": 76,
+    "inpatient_volume": 8,
+    "avg_waiting_time_minutes": 73.1,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "General Medicine",
+    "shift": "morning",
+    "outpatient_volume": 20,
+    "inpatient_volume": 13,
+    "avg_waiting_time_minutes": 56.2,
+    "patient_satisfaction_score": 121.9
+  },
+  {
+    "site": "cordoba",
+    "department": "General Medicine",
+    "shift": "afternoon",
+    "outpatient_volume": 79,
+    "inpatient_volume": 9,
+    "avg_waiting_time_minutes": 32.3,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "General Medicine",
+    "shift": "night",
+    "outpatient_volume": 47,
+    "inpatient_volume": 9,
+    "avg_waiting_time_minutes": 42.9,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "Maternity",
+    "shift": "morning",
+    "outpatient_volume": 31,
+    "inpatient_volume": 22,
+    "avg_waiting_time_minutes": 42.7,
+    "patient_satisfaction_score": 132.8
+  },
+  {
+    "site": "cordoba",
+    "department": "Maternity",
+    "shift": "afternoon",
+    "outpatient_volume": 55,
+    "inpatient_volume": 19,
+    "avg_waiting_time_minutes": 89.8,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "Maternity",
+    "shift": "night",
+    "outpatient_volume": 17,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 62.1,
+    "patient_satisfaction_score": 133.6
+  },
+  {
+    "site": "cordoba",
+    "department": "Oncology",
+    "shift": "morning",
+    "outpatient_volume": 75,
+    "inpatient_volume": 25,
+    "avg_waiting_time_minutes": 68.7,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "Oncology",
+    "shift": "afternoon",
+    "outpatient_volume": 13,
+    "inpatient_volume": 4,
+    "avg_waiting_time_minutes": 77.1,
+    "patient_satisfaction_score": 141.0
+  },
+  {
+    "site": "cordoba",
+    "department": "Oncology",
+    "shift": "night",
+    "outpatient_volume": 66,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 15.7,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "cordoba",
+    "department": "Neurology",
+    "shift": "morning",
+    "outpatient_volume": 56,
+    "inpatient_volume": 11,
+    "avg_waiting_time_minutes": 37.5,
+    "patient_satisfaction_score": 135.8
+  },
+  {
+    "site": "cordoba",
+    "department": "Neurology",
+    "shift": "afternoon",
+    "outpatient_volume": 29,
+    "inpatient_volume": 21,
+    "avg_waiting_time_minutes": 43.2,
+    "patient_satisfaction_score": 141.9
+  },
+  {
+    "site": "cordoba",
+    "department": "Neurology",
+    "shift": "night",
+    "outpatient_volume": 66,
+    "inpatient_volume": 24,
+    "avg_waiting_time_minutes": 11.5,
+    "patient_satisfaction_score": null
+  }
+]

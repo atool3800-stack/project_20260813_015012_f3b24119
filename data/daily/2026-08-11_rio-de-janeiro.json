@@ -1,0 +1,218 @@
+[
+  {
+    "site": "rio-de-janeiro",
+    "department": "Emergency",
+    "shift": "morning",
+    "outpatient_volume": 52,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 48.7,
+    "patient_satisfaction_score": 71.1
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Emergency",
+    "shift": "afternoon",
+    "outpatient_volume": 72,
+    "inpatient_volume": 6,
+    "avg_waiting_time_minutes": 50.8,
+    "patient_satisfaction_score": 88.9
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Emergency",
+    "shift": "night",
+    "outpatient_volume": 70,
+    "inpatient_volume": 7,
+    "avg_waiting_time_minutes": 71.7,
+    "patient_satisfaction_score": 92.3
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Cardiology",
+    "shift": "morning",
+    "outpatient_volume": 34,
+    "inpatient_volume": 3,
+    "avg_waiting_time_minutes": 13.2,
+    "patient_satisfaction_score": 77.2
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Cardiology",
+    "shift": "afternoon",
+    "outpatient_volume": 64,
+    "inpatient_volume": 13,
+    "avg_waiting_time_minutes": 44.7,
+    "patient_satisfaction_score": 89.2
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Cardiology",
+    "shift": "night",
+    "outpatient_volume": 22,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 39.2,
+    "patient_satisfaction_score": 73.6
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Pediatrics",
+    "shift": "morning",
+    "outpatient_volume": 23,
+    "inpatient_volume": 7,
+    "avg_waiting_time_minutes": 21.3,
+    "patient_satisfaction_score": 81.5
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Pediatrics",
+    "shift": "afternoon",
+    "outpatient_volume": 27,
+    "inpatient_volume": 13,
+    "avg_waiting_time_minutes": 20.6,
+    "patient_satisfaction_score": 78.5
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Pediatrics",
+    "shift": "night",
+    "outpatient_volume": 19,
+    "inpatient_volume": 14,
+    "avg_waiting_time_minutes": 73.7,
+    "patient_satisfaction_score": 94.2
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Orthopedics",
+    "shift": "morning",
+    "outpatient_volume": 22,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 60.4,
+    "patient_satisfaction_score": 81.6
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Orthopedics",
+    "shift": "afternoon",
+    "outpatient_volume": 11,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 83.7,
+    "patient_satisfaction_score": 93.9
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Orthopedics",
+    "shift": "night",
+    "outpatient_volume": 31,
+    "inpatient_volume": 13,
+    "avg_waiting_time_minutes": 46.3,
+    "patient_satisfaction_score": 68.5
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "General Medicine",
+    "shift": "morning",
+    "outpatient_volume": 61,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 19.0,
+    "patient_satisfaction_score": 60.1
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "General Medicine",
+    "shift": "afternoon",
+    "outpatient_volume": 59,
+    "inpatient_volume": 8,
+    "avg_waiting_time_minutes": 83.8,
+    "patient_satisfaction_score": 91.4
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "General Medicine",
+    "shift": "night",
+    "outpatient_volume": 46,
+    "inpatient_volume": 13,
+    "avg_waiting_time_minutes": 64.2,
+    "patient_satisfaction_score": 89.2
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Maternity",
+    "shift": "morning",
+    "outpatient_volume": 72,
+    "inpatient_volume": 4,
+    "avg_waiting_time_minutes": 21.1,
+    "patient_satisfaction_score": 68.7
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Maternity",
+    "shift": "afternoon",
+    "outpatient_volume": 17,
+    "inpatient_volume": 18,
+    "avg_waiting_time_minutes": 67.5,
+    "patient_satisfaction_score": 62.4
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Maternity",
+    "shift": "night",
+    "outpatient_volume": 50,
+    "inpatient_volume": 1,
+    "avg_waiting_time_minutes": 9.3,
+    "patient_satisfaction_score": 79.1
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Oncology",
+    "shift": "morning",
+    "outpatient_volume": 77,
+    "inpatient_volume": 5,
+    "avg_waiting_time_minutes": 9.8,
+    "patient_satisfaction_score": 80.3
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Oncology",
+    "shift": "afternoon",
+    "outpatient_volume": 33,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 55.6,
+    "patient_satisfaction_score": 87.0
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Oncology",
+    "shift": "night",
+    "outpatient_volume": 40,
+    "inpatient_volume": 12,
+    "avg_waiting_time_minutes": 15.2,
+    "patient_satisfaction_score": 95.6
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Neurology",
+    "shift": "morning",
+    "outpatient_volume": 41,
+    "inpatient_volume": 18,
+    "avg_waiting_time_minutes": 55.5,
+    "patient_satisfaction_score": 84.8
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Neurology",
+    "shift": "afternoon",
+    "outpatient_volume": 63,
+    "inpatient_volume": 21,
+    "avg_waiting_time_minutes": 54.6,
+    "patient_satisfaction_score": 80.9
+  },
+  {
+    "site": "rio-de-janeiro",
+    "department": "Neurology",
+    "shift": "night",
+    "outpatient_volume": 43,
+    "inpatient_volume": 6,
+    "avg_waiting_time_minutes": 61.9,
+    "patient_satisfaction_score": 72.6
+  }
+]

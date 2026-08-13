@@ -1,0 +1,218 @@
+[
+  {
+    "site": "sao-paulo-norte",
+    "department": "Emergency",
+    "shift": "morning",
+    "outpatient_volume": 57,
+    "inpatient_volume": 25,
+    "avg_waiting_time_minutes": 16.1,
+    "patient_satisfaction_score": 62.4
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Emergency",
+    "shift": "afternoon",
+    "outpatient_volume": 52,
+    "inpatient_volume": 21,
+    "avg_waiting_time_minutes": 15.4,
+    "patient_satisfaction_score": 74.1
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Emergency",
+    "shift": "night",
+    "outpatient_volume": 64,
+    "inpatient_volume": 23,
+    "avg_waiting_time_minutes": 9.4,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Cardiology",
+    "shift": "morning",
+    "outpatient_volume": 49,
+    "inpatient_volume": 11,
+    "avg_waiting_time_minutes": 13.8,
+    "patient_satisfaction_score": -9.9
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Cardiology",
+    "shift": "afternoon",
+    "outpatient_volume": 29,
+    "inpatient_volume": 21,
+    "avg_waiting_time_minutes": 46.0,
+    "patient_satisfaction_score": 93.9
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Cardiology",
+    "shift": "night",
+    "outpatient_volume": 54,
+    "inpatient_volume": 17,
+    "avg_waiting_time_minutes": 36.2,
+    "patient_satisfaction_score": 90.5
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Pediatrics",
+    "shift": "morning",
+    "outpatient_volume": 38,
+    "inpatient_volume": 25,
+    "avg_waiting_time_minutes": 41.5,
+    "patient_satisfaction_score": 82.4
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Pediatrics",
+    "shift": "afternoon",
+    "outpatient_volume": 13,
+    "inpatient_volume": 19,
+    "avg_waiting_time_minutes": 84.0,
+    "patient_satisfaction_score": 93.2
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Pediatrics",
+    "shift": "night",
+    "outpatient_volume": 44,
+    "inpatient_volume": 0,
+    "avg_waiting_time_minutes": 20.3,
+    "patient_satisfaction_score": 88.1
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Orthopedics",
+    "shift": "morning",
+    "outpatient_volume": 49,
+    "inpatient_volume": 10,
+    "avg_waiting_time_minutes": 34.8,
+    "patient_satisfaction_score": 67.3
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Orthopedics",
+    "shift": "afternoon",
+    "outpatient_volume": 28,
+    "inpatient_volume": 18,
+    "avg_waiting_time_minutes": 60.9,
+    "patient_satisfaction_score": 62.8
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Orthopedics",
+    "shift": "night",
+    "outpatient_volume": 13,
+    "inpatient_volume": 2,
+    "avg_waiting_time_minutes": 68.4,
+    "patient_satisfaction_score": 68.6
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "General Medicine",
+    "shift": "morning",
+    "outpatient_volume": 63,
+    "inpatient_volume": 14,
+    "avg_waiting_time_minutes": 34.0,
+    "patient_satisfaction_score": 74.8
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "General Medicine",
+    "shift": "afternoon",
+    "outpatient_volume": 51,
+    "inpatient_volume": 24,
+    "avg_waiting_time_minutes": 85.0,
+    "patient_satisfaction_score": 83.8
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "General Medicine",
+    "shift": "night",
+    "outpatient_volume": 16,
+    "inpatient_volume": 4,
+    "avg_waiting_time_minutes": 18.4,
+    "patient_satisfaction_score": 84.7
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Maternity",
+    "shift": "morning",
+    "outpatient_volume": 20,
+    "inpatient_volume": 8,
+    "avg_waiting_time_minutes": 42.7,
+    "patient_satisfaction_score": 77.0
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Maternity",
+    "shift": "afternoon",
+    "outpatient_volume": 66,
+    "inpatient_volume": 13,
+    "avg_waiting_time_minutes": 28.2,
+    "patient_satisfaction_score": 90.2
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Maternity",
+    "shift": "night",
+    "outpatient_volume": 24,
+    "inpatient_volume": 11,
+    "avg_waiting_time_minutes": 41.5,
+    "patient_satisfaction_score": null
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Oncology",
+    "shift": "morning",
+    "outpatient_volume": 72,
+    "inpatient_volume": 16,
+    "avg_waiting_time_minutes": 61.7,
+    "patient_satisfaction_score": 61.8
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Oncology",
+    "shift": "afternoon",
+    "outpatient_volume": 60,
+    "inpatient_volume": 19,
+    "avg_waiting_time_minutes": 9.7,
+    "patient_satisfaction_score": 68.2
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Oncology",
+    "shift": "night",
+    "outpatient_volume": 37,
+    "inpatient_volume": 24,
+    "avg_waiting_time_minutes": 16.7,
+    "patient_satisfaction_score": 70.2
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Neurology",
+    "shift": "morning",
+    "outpatient_volume": 51,
+    "inpatient_volume": 3,
+    "avg_waiting_time_minutes": 5.7,
+    "patient_satisfaction_score": 89.9
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Neurology",
+    "shift": "afternoon",
+    "outpatient_volume": 32,
+    "inpatient_volume": 4,
+    "avg_waiting_time_minutes": 37.3,
+    "patient_satisfaction_score": 88.1
+  },
+  {
+    "site": "sao-paulo-norte",
+    "department": "Neurology",
+    "shift": "night",
+    "outpatient_volume": 74,
+    "inpatient_volume": 17,
+    "avg_waiting_time_minutes": 75.8,
+    "patient_satisfaction_score": 92.2
+  }
+]
