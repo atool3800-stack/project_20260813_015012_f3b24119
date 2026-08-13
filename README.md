@@ -23,19 +23,20 @@ service window with the following fields:
 <!-- DAILY_METRICS:START -->
 ## 每日关键指标 (Daily Key Metrics)
 
-**数据日期 (Data Date):** 2026-08-11
+**数据日期 (Data Date):** 2026-08-13
 
 | 站点 (Site) | 总门诊量 (Outpatient) | 总住院量 (Inpatient) | 平均等待时间 (min) | 平均患者满意度 (Satisfaction) | 住院率 (Hospitalization %) |
 |---|---:|---:|---:|---:|---:|
-| buenos-aires-centro | 1108 | 251 | 49.6 | 85.1 | 18.5% |
-| buenos-aires-norte | 1171 | 271 | 48.8 | 81.6 | 18.8% |
-| cordoba | 1041 | 361 | 45.9 | 79.8 | 25.7% |
-| rio-de-janeiro | 1049 | 191 | 45.5 | 80.9 | 15.4% |
-| sao-paulo-central | 1039 | 298 | 42.8 | 79.5 | 22.3% |
-| sao-paulo-norte | 1207 | 279 | 41.7 | 81.8 | 18.8% |
-| **总计 (Overall)** | **6615** | **1651** | **45.7** | **81.5** | **20.0%** |
+| buenos-aires-centro | 1147 | 279 | 53.0 | 84.0 | 19.6% |
+| buenos-aires-norte | 1027 | 244 | 50.2 | 81.5 | 19.2% |
+| cordoba | 1146 | 301 | 44.7 | N/A | 20.8% |
+| rio-de-janeiro | 1014 | 316 | 49.1 | 80.7 | 23.8% |
+| sao-paulo-central | 819 | 323 | 54.1 | 79.2 | 28.3% |
+| sao-paulo-norte | 1056 | 349 | 37.6 | 79.2 | 24.8% |
+| **总计 (Overall)** | **6209** | **1812** | **48.1** | **81.0** | **22.6%** |
 
-*Last updated (outdated): 2026-08-11 — refreshed automatically on the next sync.*
+*生成时间 (Generated): 2026-08-13 05:06:37 UTC*
+*读取数据文件数 (Data files read): 6*
 <!-- DAILY_METRICS:END -->
 
 ---
